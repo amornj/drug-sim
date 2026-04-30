@@ -1,0 +1,4203 @@
+[
+  {
+    "id": "epinephrine",
+    "rxcui": "3992",
+    "name": "epinephrine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ff8a65",
+    "routes": [
+      "IV",
+      "IM"
+    ],
+    "onsetSec": 3,
+    "peakSec": 12,
+    "durationSec": 90,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 2.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 3.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "MAP",
+        "amount": 2.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "Glucose",
+        "amount": 1.2,
+        "curve": "exponential-decay",
+        "startSec": 0,
+        "durationSec": 70
+      }
+    ],
+    "cypTags": [
+      "COMT-substrate",
+      "MAO-A-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Mixed alpha/beta catecholamine pressor.",
+      "flavor": "Makes the monitor wake up and the dummy regret dying."
+    }
+  },
+  {
+    "id": "norepinephrine",
+    "rxcui": "7512",
+    "name": "norepinephrine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ff7043",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 2,
+    "peakSec": 10,
+    "durationSec": 90,
+    "baseEffects": [
+      {
+        "vital": "BP_sys",
+        "amount": 4.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "MAP",
+        "amount": 3.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "HR",
+        "amount": 0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [
+      "COMT-substrate",
+      "MAO-A-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Alpha-heavy vasopressor with a smaller beta kick.",
+      "flavor": "The blood pressure rises first and the vibe gets colder."
+    }
+  },
+  {
+    "id": "atropine",
+    "rxcui": "1223",
+    "name": "atropine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffb74d",
+    "routes": [
+      "IV",
+      "IM"
+    ],
+    "onsetSec": 8,
+    "peakSec": 25,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 2.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 150
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "anticholinergic"
+    ],
+    "bookText": {
+      "mechanism": "Muscarinic antagonist that removes vagal braking.",
+      "flavor": "Pupils widen, pulse climbs, and the dummy looks suspiciously dry."
+    }
+  },
+  {
+    "id": "amiodarone",
+    "rxcui": "703",
+    "name": "amiodarone",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffcc80",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 480,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -1.7,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 260
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2C9-inhibitor",
+      "CYP3A4-inhibitor",
+      "CYP3A4-substrate",
+      "OCT-inhibitor",
+      "P-gp-inhibitor"
+    ],
+    "stackTags": [
+      "bradycardia",
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Broad antiarrhythmic with heavy conduction drag and QT baggage.",
+      "flavor": "The waveform calms down while the future paperwork multiplies."
+    }
+  },
+  {
+    "id": "digoxin",
+    "rxcui": "3407",
+    "name": "digoxin",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffd180",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 40,
+    "peakSec": 120,
+    "durationSec": 720,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -1.6,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 420
+      },
+      {
+        "vital": "MAP",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 300
+      },
+      {
+        "vital": "K",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 420
+      }
+    ],
+    "cypTags": [
+      "EHC-substrate",
+      "P-gp-substrate"
+    ],
+    "stackTags": [
+      "bradycardia"
+    ],
+    "bookText": {
+      "mechanism": "Na/K ATPase inhibitor with vagotonic and inotropic effects.",
+      "flavor": "Useful until it stops being useful and starts being cursed on its own."
+    }
+  },
+  {
+    "id": "lidocaine",
+    "rxcui": "6387",
+    "name": "lidocaine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffe082",
+    "routes": [
+      "IV",
+      "TOPICAL"
+    ],
+    "onsetSec": 6,
+    "peakSec": 18,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 70
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Sodium-channel blocker with antiarrhythmic and anesthetic behavior.",
+      "flavor": "The heart gets less twitchy and the dummy gets slightly floaty."
+    }
+  },
+  {
+    "id": "propranolol",
+    "rxcui": "8787",
+    "name": "propranolol",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffca28",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -1.9,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -1.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "bradycardia"
+    ],
+    "bookText": {
+      "mechanism": "Nonselective beta blocker that slows rate and blunts catecholamine chaos.",
+      "flavor": "The monitor stops panicking and the lungs begin to file complaints."
+    }
+  },
+  {
+    "id": "metoprolol",
+    "rxcui": "6918",
+    "name": "metoprolol",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#fdd835",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -1.7,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "bradycardia"
+    ],
+    "bookText": {
+      "mechanism": "Beta-1-preferring rate-slower.",
+      "flavor": "Cleaner than propranolol but still capable of parking the pulse."
+    }
+  },
+  {
+    "id": "verapamil",
+    "rxcui": "11170",
+    "name": "verapamil",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#fff176",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 70,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -1.8,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "MAP",
+        "amount": -0.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-inhibitor",
+      "CYP3A4-substrate",
+      "MATE-inhibitor",
+      "OCT-inhibitor",
+      "P-gp-inhibitor"
+    ],
+    "stackTags": [
+      "bradycardia",
+      "fluidretention",
+      "myocardialdepression"
+    ],
+    "bookText": {
+      "mechanism": "Non-dihydropyridine calcium-channel blocker with AV node drag.",
+      "flavor": "Useful if you want the rate lower and the pressure a little worried."
+    }
+  },
+  {
+    "id": "nitroglycerin",
+    "rxcui": "4917",
+    "name": "nitroglycerin",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffd54f",
+    "routes": [
+      "IV",
+      "TOPICAL",
+      "PO"
+    ],
+    "onsetSec": 5,
+    "peakSec": 18,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "BP_sys",
+        "amount": -3.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 70
+      },
+      {
+        "vital": "MAP",
+        "amount": -2.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 70
+      },
+      {
+        "vital": "HR",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 70
+      }
+    ],
+    "cypTags": [
+      "UGT-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Nitric-oxide donor vasodilator.",
+      "flavor": "Pressure melts fast and the room suddenly needs a headache particle system."
+    }
+  },
+  {
+    "id": "adenosine",
+    "rxcui": "296",
+    "name": "adenosine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#ffee58",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 1,
+    "peakSec": 3,
+    "durationSec": 8,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -12,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 3
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.4,
+        "curve": "exponential-decay",
+        "startSec": 0,
+        "durationSec": 6
+      }
+    ],
+    "cypTags": [
+      "Adenosine-deaminase-substrate"
+    ],
+    "stackTags": [
+      "bradycardia"
+    ],
+    "bookText": {
+      "mechanism": "Ultra-short AV nodal block in a syringe.",
+      "flavor": "The heart briefly sees God and then hopefully comes back organized."
+    }
+  },
+  {
+    "id": "dobutamine",
+    "rxcui": "3616",
+    "name": "dobutamine",
+    "category": "Cardiovascular",
+    "isCursed": false,
+    "color": "#fff59d",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 6,
+    "peakSec": 20,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "MAP",
+        "amount": 1.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 1.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "HR",
+        "amount": 1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Beta-leaning inotrope with some chronotropy.",
+      "flavor": "The monitor looks more hopeful while the myocardium spends its rent money."
+    }
+  },
+  {
+    "id": "warfarin",
+    "rxcui": "11289",
+    "name": "warfarin",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#ef5350",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 90,
+    "peakSec": 240,
+    "durationSec": 900,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": 1.8,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 540
+      }
+    ],
+    "cypTags": [
+      "Carbonyl-reductase-substrate",
+      "CYP1A2-substrate",
+      "CYP2C9-substrate",
+      "EHC-substrate"
+    ],
+    "stackTags": [
+      "bleeding"
+    ],
+    "bookText": {
+      "mechanism": "Vitamin K antagonism with delayed anticoagulant effect.",
+      "flavor": "Nothing happens until suddenly every wound feels expensive."
+    }
+  },
+  {
+    "id": "heparin",
+    "rxcui": "235473",
+    "name": "heparin",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#e53935",
+    "routes": [
+      "IV",
+      "SC"
+    ],
+    "onsetSec": 10,
+    "peakSec": 30,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": 0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 160
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "bleeding"
+    ],
+    "bookText": {
+      "mechanism": "Antithrombin-potentiating anticoagulant.",
+      "flavor": "Blood stops clotting like it has somewhere better to be."
+    }
+  },
+  {
+    "id": "rivaroxaban",
+    "rxcui": "1114195",
+    "name": "rivaroxaban",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#d32f2f",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 35,
+    "peakSec": 80,
+    "durationSec": 360,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": 1,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate",
+      "P-gp-substrate",
+      "Renal-elim-partial"
+    ],
+    "stackTags": [
+      "bleeding"
+    ],
+    "bookText": {
+      "mechanism": "Direct factor Xa inhibition.",
+      "flavor": "A modern bleeding switch with fewer rituals and similar consequences."
+    }
+  },
+  {
+    "id": "aspirin",
+    "rxcui": "1191",
+    "name": "aspirin",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#c62828",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 30,
+    "peakSec": 70,
+    "durationSec": 420,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": 0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "pH",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "Esterase-rapid-hydrolysis",
+      "OAT-substrate",
+      "SULT-inhibitor",
+      "UGT-substrate"
+    ],
+    "stackTags": [
+      "bleeding",
+      "hyperuricemia"
+    ],
+    "bookText": {
+      "mechanism": "Cyclooxygenase blockade with antiplatelet effect.",
+      "flavor": "Tiny tablet, huge confidence, surprisingly sharp teeth in stacks."
+    }
+  },
+  {
+    "id": "clopidogrel",
+    "rxcui": "32968",
+    "name": "clopidogrel",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#b71c1c",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 45,
+    "peakSec": 120,
+    "durationSec": 480,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": 0.5,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 260
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-inhibitor",
+      "CYP2C19-substrate"
+    ],
+    "stackTags": [
+      "bleeding"
+    ],
+    "bookText": {
+      "mechanism": "Irreversible platelet P2Y12 blockade after activation.",
+      "flavor": "Less dramatic by itself, nastier once friends arrive."
+    }
+  },
+  {
+    "id": "tranexamic-acid",
+    "rxcui": "10691",
+    "name": "tranexamic acid",
+    "category": "Anticoagulants / Antiplatelets",
+    "isCursed": false,
+    "color": "#ff8a80",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "INR",
+        "amount": -0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 160
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Antifibrinolytic that helps clots stick around.",
+      "flavor": "The bleeding slows down and the slab starts looking less like modern art."
+    }
+  },
+  {
+    "id": "propofol",
+    "rxcui": "8782",
+    "name": "propofol",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#f5f5f5",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 5,
+    "peakSec": 15,
+    "durationSec": 90,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -5.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 50
+      },
+      {
+        "vital": "RR",
+        "amount": -2.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 50
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -1.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 50
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-substrate",
+      "CYP2C9-substrate",
+      "UGT1A9-substrate"
+    ],
+    "stackTags": [
+      "lacticacidosis",
+      "myocardialdepression"
+    ],
+    "bookText": {
+      "mechanism": "Fast GABAergic sedative-hypnotic.",
+      "flavor": "The milk of amnesia, now with more ragdoll collapse."
+    }
+  },
+  {
+    "id": "ketamine",
+    "rxcui": "6130",
+    "name": "ketamine",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#e0e0e0",
+    "routes": [
+      "IV",
+      "IM"
+    ],
+    "onsetSec": 8,
+    "peakSec": 20,
+    "durationSec": 150,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -4.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "HR",
+        "amount": 1.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Dissociative NMDA antagonism with sympathetic lift.",
+      "flavor": "The body goes elsewhere while the pulse often keeps hustling."
+    }
+  },
+  {
+    "id": "midazolam",
+    "rxcui": "6960",
+    "name": "midazolam",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#eeeeee",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 12,
+    "peakSec": 30,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -4.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 110
+      },
+      {
+        "vital": "RR",
+        "amount": -1.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 110
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression"
+    ],
+    "bookText": {
+      "mechanism": "Short-acting benzodiazepine sedation.",
+      "flavor": "Useful for calming panic, procedures, and several regrettable combinations."
+    }
+  },
+  {
+    "id": "lorazepam",
+    "rxcui": "6470",
+    "name": "lorazepam",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#e8eaf6",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 18,
+    "peakSec": 45,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -4.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "RR",
+        "amount": -1.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "EHC-substrate",
+      "UGT-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression",
+      "hagma"
+    ],
+    "bookText": {
+      "mechanism": "Intermediate benzodiazepine sedation and anticonvulsant effect.",
+      "flavor": "The dummy softens, breathing slows, and the event log gets less frantic."
+    }
+  },
+  {
+    "id": "etomidate",
+    "rxcui": "4177",
+    "name": "etomidate",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#eceff1",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 4,
+    "peakSec": 12,
+    "durationSec": 60,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -6.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "RR",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 30
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Fast hypnotic with relatively lighter hemodynamic drop.",
+      "flavor": "A swift off-switch for consciousness with fewer blood-pressure apologies."
+    }
+  },
+  {
+    "id": "dexmedetomidine",
+    "rxcui": "48937",
+    "name": "dexmedetomidine",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#cfd8dc",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 25,
+    "peakSec": 60,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -3.1,
+        "curve": "sigmoid",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "HR",
+        "amount": -1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2A6-substrate",
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "bradycardia"
+    ],
+    "bookText": {
+      "mechanism": "Alpha-2 agonist sedation with bradycardic tendencies.",
+      "flavor": "The dummy gets calm in a way the monitor finds mildly concerning."
+    }
+  },
+  {
+    "id": "thiopental",
+    "rxcui": "10493",
+    "name": "thiopental",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#d7ccc8",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 5,
+    "peakSec": 14,
+    "durationSec": 90,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -5.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "RR",
+        "amount": -2.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-substrate",
+      "CYP2C19-substrate",
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Barbiturate hypnotic with respiratory and pressure suppression.",
+      "flavor": "An old-school hammer that still hits hard."
+    }
+  },
+  {
+    "id": "nitrous-oxide",
+    "rxcui": "7486",
+    "name": "nitrous oxide",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#fafafa",
+    "routes": [
+      "INH"
+    ],
+    "onsetSec": 6,
+    "peakSec": 15,
+    "durationSec": 80,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "RR",
+        "amount": -0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Inhaled dissociative-analgesic gas.",
+      "flavor": "The monitor stays fairly polite while the dummy enters cartoon dentistry mode."
+    }
+  },
+  {
+    "id": "sevoflurane",
+    "rxcui": "36453",
+    "name": "sevoflurane",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#f0f4c3",
+    "routes": [
+      "INH"
+    ],
+    "onsetSec": 10,
+    "peakSec": 28,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -5.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -1.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "RR",
+        "amount": -1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Volatile anesthetic with smooth inhaled sedation.",
+      "flavor": "Operating-room respectability with sandbox consequences."
+    }
+  },
+  {
+    "id": "succinylcholine",
+    "rxcui": "10154",
+    "name": "succinylcholine",
+    "category": "Sedatives / Anesthetics",
+    "isCursed": false,
+    "color": "#c5e1a5",
+    "routes": [
+      "IV",
+      "IM"
+    ],
+    "onsetSec": 4,
+    "peakSec": 10,
+    "durationSec": 70,
+    "baseEffects": [
+      {
+        "vital": "RR",
+        "amount": -10,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      },
+      {
+        "vital": "K",
+        "amount": 1.2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 0,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [
+      "Plasma-cholinesterase-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Depolarizing paralytic that stops breathing, not awareness.",
+      "flavor": "A frighteningly elegant reminder to ventilate your problems."
+    }
+  },
+  {
+    "id": "fentanyl",
+    "rxcui": "4337",
+    "name": "fentanyl",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#8e24aa",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 8,
+    "peakSec": 20,
+    "durationSec": 160,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -3.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      },
+      {
+        "vital": "RR",
+        "amount": -3.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      },
+      {
+        "vital": "HR",
+        "amount": -0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "Potent mu-opioid agonist with prominent respiratory suppression.",
+      "flavor": "Tiny dose, giant quieting effect, awful stack partner."
+    }
+  },
+  {
+    "id": "morphine",
+    "rxcui": "7052",
+    "name": "morphine",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#7b1fa2",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 15,
+    "peakSec": 45,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "RR",
+        "amount": -2.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "EHC-substrate",
+      "UGT-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression"
+    ],
+    "bookText": {
+      "mechanism": "Classic mu-opioid agonist.",
+      "flavor": "The old reliable way to make the dummy breathe less enthusiastically."
+    }
+  },
+  {
+    "id": "hydromorphone",
+    "rxcui": "3423",
+    "name": "hydromorphone",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#6a1b9a",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 190,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -3.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "RR",
+        "amount": -2.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "UGT-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression"
+    ],
+    "bookText": {
+      "mechanism": "Potent opioid agonist with cleaner volume than morphine.",
+      "flavor": "Less liquid, same bad idea when benzos are already in the room."
+    }
+  },
+  {
+    "id": "tramadol",
+    "rxcui": "10689",
+    "name": "tramadol",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#9c27b0",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 150
+      },
+      {
+        "vital": "RR",
+        "amount": -1.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 150
+      },
+      {
+        "vital": "HR",
+        "amount": 0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 150
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression",
+      "druginducedseizure",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "Weak opioid plus monoamine reuptake effects.",
+      "flavor": "Milder on paper, sneakier in serotonin and seizure stacks."
+    }
+  },
+  {
+    "id": "methadone",
+    "rxcui": "6813",
+    "name": "methadone",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#ab47bc",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 30,
+    "peakSec": 80,
+    "durationSec": 420,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "RR",
+        "amount": -2.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "HR",
+        "amount": -0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-substrate",
+      "CYP2D6-inhibitor",
+      "CYP2D6-substrate",
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression",
+      "qt",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "Long-acting opioid with notable QT baggage.",
+      "flavor": "Lasts, lingers, and loves making torsades a possibility."
+    }
+  },
+  {
+    "id": "naloxone",
+    "rxcui": "7242",
+    "name": "naloxone",
+    "category": "Opioids & reversals",
+    "isCursed": false,
+    "color": "#ce93d8",
+    "routes": [
+      "IV",
+      "IM",
+      "SC"
+    ],
+    "onsetSec": 3,
+    "peakSec": 10,
+    "durationSec": 80,
+    "baseEffects": [
+      {
+        "vital": "RR",
+        "amount": 4.5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "HR",
+        "amount": 0.8,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 25
+      }
+    ],
+    "cypTags": [
+      "UGT-met"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Competitive opioid antagonist.",
+      "flavor": "Turns a sleepy disaster into an angry one in seconds."
+    }
+  },
+  {
+    "id": "haloperidol",
+    "rxcui": "5093",
+    "name": "haloperidol",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#5c6bc0",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "HR",
+        "amount": -0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "eps",
+      "hyponatremia",
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Potent D2 antagonism with EPS and QT baggage.",
+      "flavor": "The agitation cools down while the ECG quietly sharpens its knives."
+    }
+  },
+  {
+    "id": "quetiapine",
+    "rxcui": "51272",
+    "name": "quetiapine",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#7986cb",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 35,
+    "peakSec": 90,
+    "durationSec": 360,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "HR",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "anticholinergic",
+      "hyperglycemia",
+      "hyponatremia",
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Sedating atypical antipsychotic.",
+      "flavor": "Half blanket, half QT paperwork."
+    }
+  },
+  {
+    "id": "fluoxetine",
+    "rxcui": "4493",
+    "name": "fluoxetine",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#3f51b5",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 60,
+    "peakSec": 180,
+    "durationSec": 720,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": 0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      }
+    ],
+    "cypTags": [
+      "CYP2C19-inhibitor",
+      "CYP2C9-inhibitor",
+      "CYP2D6-inhibitor",
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "bleeding",
+      "hyponatremia",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "SSRI with strong CYP2D6 inhibition.",
+      "flavor": "Quiet by itself, chaotic when stacked with the wrong company."
+    }
+  },
+  {
+    "id": "sertraline",
+    "rxcui": "36437",
+    "name": "sertraline",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#3949ab",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 60,
+    "peakSec": 180,
+    "durationSec": 720,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-inhibitor",
+      "CYP2C19-inhibitor",
+      "CYP2C9-inhibitor",
+      "CYP2D6-inhibitor"
+    ],
+    "stackTags": [
+      "bleeding",
+      "hyponatremia",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "SSRI with serotonergic and modest CYP effects.",
+      "flavor": "Looks harmless until bleeding and serotonin stacks appear together."
+    }
+  },
+  {
+    "id": "lithium",
+    "rxcui": "42351",
+    "name": "lithium",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#303f9f",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 50,
+    "peakSec": 140,
+    "durationSec": 600,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 240
+      },
+      {
+        "vital": "Na",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 240
+      },
+      {
+        "vital": "K",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 240
+      }
+    ],
+    "cypTags": [
+      "Renal-elim-major"
+    ],
+    "stackTags": [
+      "druginducedseizure",
+      "hypercalcemia",
+      "hypernatremia",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "Mood stabilizer with renal clearance and narrow margin for nonsense.",
+      "flavor": "Perfectly calm until the kidneys take a day off."
+    }
+  },
+  {
+    "id": "phenelzine",
+    "rxcui": "8123",
+    "name": "phenelzine",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#283593",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 70,
+    "peakSec": 180,
+    "durationSec": 720,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": 0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      },
+      {
+        "vital": "BP_sys",
+        "amount": -0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 280
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "MAOI with very bad social skills around serotonergic drugs.",
+      "flavor": "Quiet tablet, catastrophic group chat participant."
+    }
+  },
+  {
+    "id": "bupropion",
+    "rxcui": "42347",
+    "name": "bupropion",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#1a237e",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 45,
+    "peakSec": 120,
+    "durationSec": 420,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 0.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2B6-substrate",
+      "CYP2D6-inhibitor"
+    ],
+    "stackTags": [
+      "druginducedseizure"
+    ],
+    "bookText": {
+      "mechanism": "Norepinephrine/dopamine reuptake inhibition with seizure baggage.",
+      "flavor": "An antidepressant that occasionally wants to audition as a stimulant."
+    }
+  },
+  {
+    "id": "diazepam",
+    "rxcui": "3322",
+    "name": "diazepam",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#9fa8da",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 18,
+    "peakSec": 50,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -3.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "RR",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2C19-substrate",
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "cnsdepression",
+      "hagma"
+    ],
+    "bookText": {
+      "mechanism": "Longer-acting benzodiazepine with sedation and anticonvulsant effect.",
+      "flavor": "Comforting until it teams up with opioids and becomes a plot device."
+    }
+  },
+  {
+    "id": "flumazenil",
+    "rxcui": "4457",
+    "name": "flumazenil",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#c5cae9",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 5,
+    "peakSec": 12,
+    "durationSec": 70,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": 4.2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 25
+      },
+      {
+        "vital": "RR",
+        "amount": 1.6,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 25
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Benzodiazepine receptor antagonist.",
+      "flavor": "Can wake the dummy up, or wake the seizures up first."
+    }
+  },
+  {
+    "id": "amitriptyline",
+    "rxcui": "704",
+    "name": "amitriptyline",
+    "category": "Psychiatric",
+    "isCursed": false,
+    "color": "#7986cb",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 40,
+    "peakSec": 100,
+    "durationSec": 420,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "HR",
+        "amount": 0.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "anticholinergic",
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "TCA with anticholinergic and sodium-channel toxicity baggage.",
+      "flavor": "A whole syndromic starter pack in one tablet."
+    }
+  },
+  {
+    "id": "caffeine",
+    "rxcui": "1886",
+    "name": "caffeine",
+    "category": "Stimulants",
+    "isCursed": false,
+    "color": "#8d6e63",
+    "routes": [
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 18,
+    "peakSec": 45,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 1.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "CYP1A2-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Adenosine antagonism with mild stimulant effect.",
+      "flavor": "The friendly stimulant until you weaponize volume."
+    }
+  },
+  {
+    "id": "methylphenidate",
+    "rxcui": "6901",
+    "name": "methylphenidate",
+    "category": "Stimulants",
+    "isCursed": false,
+    "color": "#795548",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 60,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "CES1-hydrolysis"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Catecholamine reuptake inhibition.",
+      "flavor": "Attention improves right up until the monitor starts shouting."
+    }
+  },
+  {
+    "id": "amphetamine",
+    "rxcui": "725",
+    "name": "amphetamine",
+    "category": "Stimulants",
+    "isCursed": false,
+    "color": "#6d4c41",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 50,
+    "durationSec": 260,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 1.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 170
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 170
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 170
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 1.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 170
+      }
+    ],
+    "cypTags": [
+      "CYP2D6-substrate"
+    ],
+    "stackTags": [
+      "myocardialdepression"
+    ],
+    "bookText": {
+      "mechanism": "Monoamine releasing stimulant.",
+      "flavor": "The pulse runs ahead of the rest of the body and never apologizes."
+    }
+  },
+  {
+    "id": "cocaine",
+    "rxcui": "2653",
+    "name": "cocaine",
+    "category": "Stimulants",
+    "isCursed": false,
+    "color": "#5d4037",
+    "routes": [
+      "TOPICAL",
+      "PO",
+      "INH"
+    ],
+    "onsetSec": 10,
+    "peakSec": 25,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 2.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "BP_sys",
+        "amount": 2.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 1.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [
+      "Plasma-cholinesterase-substrate"
+    ],
+    "stackTags": [
+      "myocardialdepression"
+    ],
+    "bookText": {
+      "mechanism": "Monoamine reuptake inhibition plus sodium-channel activity.",
+      "flavor": "A stimulant and arrhythmia demo reel sharing one vial."
+    }
+  },
+  {
+    "id": "ciprofloxacin",
+    "rxcui": "2551",
+    "name": "ciprofloxacin",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#26a69a",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 70,
+    "durationSec": 280,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "CYP1A2-inhibitor",
+      "CYP3A4-inhibitor"
+    ],
+    "stackTags": [
+      "druginducedseizure",
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Fluoroquinolone with CYP1A2 inhibition and seizure/QT baggage.",
+      "flavor": "An antibiotic that secretly wants to join three different hazard stacks."
+    }
+  },
+  {
+    "id": "azithromycin",
+    "rxcui": "18631",
+    "name": "azithromycin",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#26c6da",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 70,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "P-gp-substrate"
+    ],
+    "stackTags": [
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Macrolide with QT baggage.",
+      "flavor": "Quiet alone, dramatic in the wrong company."
+    }
+  },
+  {
+    "id": "clarithromycin",
+    "rxcui": "21212",
+    "name": "clarithromycin",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#00acc1",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 30,
+    "peakSec": 80,
+    "durationSec": 320,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-inhibitor",
+      "P-gp-inhibitor"
+    ],
+    "stackTags": [
+      "ergotism",
+      "qt"
+    ],
+    "bookText": {
+      "mechanism": "Macrolide and strong CYP3A4/P-gp troublemaker.",
+      "flavor": "The antibiotic equivalent of 'this meeting could have been an email.'"
+    }
+  },
+  {
+    "id": "ketoconazole",
+    "rxcui": "6135",
+    "name": "ketoconazole",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#00897b",
+    "routes": [
+      "PO",
+      "TOPICAL"
+    ],
+    "onsetSec": 30,
+    "peakSec": 90,
+    "durationSec": 360,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "CYP2C19-inhibitor",
+      "CYP2C9-inhibitor",
+      "CYP2D6-inhibitor",
+      "CYP3A4-inhibitor",
+      "CYP3A4-substrate",
+      "MATE-inhibitor",
+      "OCT-inhibitor",
+      "P-gp-inhibitor",
+      "UGT-inhibitor"
+    ],
+    "stackTags": [
+      "ergotism"
+    ],
+    "bookText": {
+      "mechanism": "Azole antifungal and major multi-pathway inhibitor.",
+      "flavor": "Tiny antifungal, enormous interaction footprint."
+    }
+  },
+  {
+    "id": "metronidazole",
+    "rxcui": "6922",
+    "name": "metronidazole",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#00838f",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 20,
+    "peakSec": 60,
+    "durationSec": 260,
+    "baseEffects": [
+      {
+        "vital": "pH",
+        "amount": -0.05,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "CYP2C9-inhibitor",
+      "Nitroreductase-substrate"
+    ],
+    "stackTags": [
+      "druginducedseizure"
+    ],
+    "bookText": {
+      "mechanism": "Nitroimidazole with CYP2C9 inhibition and neurotoxicity baggage.",
+      "flavor": "Usually boring until the seizure stack asks for a volunteer."
+    }
+  },
+  {
+    "id": "trimethoprim-sulfamethoxazole",
+    "rxcui": "10829",
+    "name": "trimethoprim-sulfamethoxazole",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#26c6da",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 70,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "K",
+        "amount": 0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "pH",
+        "amount": -0.05,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [
+      "CYP2C8-inhibitor",
+      "CYP2C9-inhibitor",
+      "MATE-inhibitor",
+      "NAT2-substrate",
+      "OCT-inhibitor"
+    ],
+    "stackTags": [
+      "hagma",
+      "hyperkalemia"
+    ],
+    "bookText": {
+      "mechanism": "Combination antimicrobial with trimethoprim-driven potassium and CYP baggage.",
+      "flavor": "Looks routine until kidneys, potassium, or warfarin show up."
+    }
+  },
+  {
+    "id": "vancomycin",
+    "rxcui": "11124",
+    "name": "vancomycin",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#00bcd4",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 25,
+    "peakSec": 80,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "Renal-elim-major"
+    ],
+    "stackTags": [
+      "nephrotoxic"
+    ],
+    "bookText": {
+      "mechanism": "Glycopeptide with renal toxicity baggage.",
+      "flavor": "The kidneys begin bargaining as the trough gets ambitious."
+    }
+  },
+  {
+    "id": "gentamicin",
+    "rxcui": "1596450",
+    "name": "gentamicin",
+    "category": "Antibiotics / Antifungals",
+    "isCursed": false,
+    "color": "#4dd0e1",
+    "routes": [
+      "IV",
+      "IM"
+    ],
+    "onsetSec": 20,
+    "peakSec": 70,
+    "durationSec": 280,
+    "baseEffects": [
+      {
+        "vital": "K",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "Renal-elim-major"
+    ],
+    "stackTags": [
+      "nephrotoxic"
+    ],
+    "bookText": {
+      "mechanism": "Aminoglycoside with nephrotoxic and neurotoxic baggage.",
+      "flavor": "An excellent way to make the kidneys dislike you professionally."
+    }
+  },
+  {
+    "id": "diphenhydramine",
+    "rxcui": "3498",
+    "name": "diphenhydramine",
+    "category": "Antihistamines / Anticholinergics",
+    "isCursed": false,
+    "color": "#66bb6a",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 15,
+    "peakSec": 40,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "HR",
+        "amount": 0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "anticholinergic"
+    ],
+    "bookText": {
+      "mechanism": "First-generation antihistamine with anticholinergic load.",
+      "flavor": "Allergy pill by label, delirium ingredient by ambition."
+    }
+  },
+  {
+    "id": "scopolamine",
+    "rxcui": "9601",
+    "name": "scopolamine",
+    "category": "Antihistamines / Anticholinergics",
+    "isCursed": false,
+    "color": "#43a047",
+    "routes": [
+      "TOPICAL",
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 25,
+    "peakSec": 60,
+    "durationSec": 300,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "HR",
+        "amount": 0.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 180
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "anticholinergic"
+    ],
+    "bookText": {
+      "mechanism": "Potent central antimuscarinic.",
+      "flavor": "Great for motion sickness, less great for pupils, sweat glands, and reality."
+    }
+  },
+  {
+    "id": "glycopyrrolate",
+    "rxcui": "manual:glycopyrrolate",
+    "name": "glycopyrrolate",
+    "category": "Antihistamines / Anticholinergics",
+    "isCursed": false,
+    "color": "#2e7d32",
+    "routes": [
+      "IV",
+      "IM",
+      "PO"
+    ],
+    "onsetSec": 15,
+    "peakSec": 40,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "anticholinergic"
+    ],
+    "bookText": {
+      "mechanism": "Peripheral antimuscarinic with less central spill than scopolamine.",
+      "flavor": "Dryer, faster, and still perfectly capable of making the monitor weird."
+    }
+  },
+  {
+    "id": "ipratropium",
+    "rxcui": "7213",
+    "name": "ipratropium",
+    "category": "Antihistamines / Anticholinergics",
+    "isCursed": false,
+    "color": "#81c784",
+    "routes": [
+      "INH"
+    ],
+    "onsetSec": 12,
+    "peakSec": 30,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "RR",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "HR",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "anticholinergic"
+    ],
+    "bookText": {
+      "mechanism": "Inhaled antimuscarinic bronchodilator.",
+      "flavor": "Lungs open a bit while the anticholinergic ledger quietly updates."
+    }
+  },
+  {
+    "id": "insulin",
+    "rxcui": "253182",
+    "name": "insulin",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#26c6da",
+    "routes": [
+      "IV",
+      "SC",
+      "INH"
+    ],
+    "onsetSec": 10,
+    "peakSec": 35,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": -4.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "K",
+        "amount": -1.3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "CYP1A2-inducer",
+      "Protease-Peptidase-substrate"
+    ],
+    "stackTags": [
+      "hypoglycemia",
+      "hypokalemia"
+    ],
+    "bookText": {
+      "mechanism": "Peptide hormone driving glucose and potassium intracellularly.",
+      "flavor": "A lifesaver, a hypoglycemia generator, and a QT accomplice depending on context."
+    }
+  },
+  {
+    "id": "glucagon",
+    "rxcui": "4832",
+    "name": "glucagon",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#00acc1",
+    "routes": [
+      "IV",
+      "IM",
+      "SC"
+    ],
+    "onsetSec": 8,
+    "peakSec": 20,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": 4,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      },
+      {
+        "vital": "HR",
+        "amount": 0.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 40
+      }
+    ],
+    "cypTags": [
+      "Protease-Peptidase-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Counter-regulatory peptide that raises glucose.",
+      "flavor": "Emergency sugar diplomacy in a vial."
+    }
+  },
+  {
+    "id": "metformin",
+    "rxcui": "6809",
+    "name": "metformin",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#26a69a",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 60,
+    "peakSec": 180,
+    "durationSec": 600,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": -1.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 260
+      },
+      {
+        "vital": "pH",
+        "amount": -0.08,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 260
+      }
+    ],
+    "cypTags": [
+      "MATE-substrate",
+      "OCT-substrate",
+      "Renal-elim-major"
+    ],
+    "stackTags": [
+      "lacticacidosis"
+    ],
+    "bookText": {
+      "mechanism": "Glucose-lowering biguanide with lactic acidosis baggage in the wrong context.",
+      "flavor": "A quiet tablet until perfusion, kidneys, or linezolid make it louder."
+    }
+  },
+  {
+    "id": "levothyroxine",
+    "rxcui": "10582",
+    "name": "levothyroxine",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#80deea",
+    "routes": [
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 80,
+    "peakSec": 220,
+    "durationSec": 900,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 0.9,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 320
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 320
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 0.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 320
+      }
+    ],
+    "cypTags": [
+      "Conjugation-substrate",
+      "EHC-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Thyroid hormone replacement with metabolic acceleration.",
+      "flavor": "The body remembers it has an engine and starts revving."
+    }
+  },
+  {
+    "id": "dextrose-50",
+    "rxcui": "4850",
+    "name": "dextrose 50%",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#4dd0e1",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 2,
+    "peakSec": 8,
+    "durationSec": 40,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": 6.5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 12
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Rapid concentrated glucose load.",
+      "flavor": "Syrupy salvation for hypoglycemia and a bad idea for everything else."
+    }
+  },
+  {
+    "id": "hydrocortisone",
+    "rxcui": "5492",
+    "name": "hydrocortisone",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#26c6da",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 35,
+    "peakSec": 90,
+    "durationSec": 360,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": 0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "Temp",
+        "amount": -0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "K",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "fluidretention",
+      "hyperglycemia",
+      "hypernatremia",
+      "hypokalemia"
+    ],
+    "bookText": {
+      "mechanism": "Glucocorticoid with mineralocorticoid spill.",
+      "flavor": "The inflammation goes down while glucose and sodium start plotting."
+    }
+  },
+  {
+    "id": "methylprednisolone",
+    "rxcui": "6902",
+    "name": "methylprednisolone",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#00bcd4",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 35,
+    "peakSec": 90,
+    "durationSec": 360,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": 1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      },
+      {
+        "vital": "K",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 220
+      }
+    ],
+    "cypTags": [
+      "CYP3A4-substrate"
+    ],
+    "stackTags": [
+      "fluidretention",
+      "hyperglycemia",
+      "hypernatremia",
+      "hypokalemia"
+    ],
+    "bookText": {
+      "mechanism": "Glucocorticoid with strong anti-inflammatory effect.",
+      "flavor": "A steroid with fewer salt vibes and plenty of glucose enthusiasm."
+    }
+  },
+  {
+    "id": "octreotide",
+    "rxcui": "7617",
+    "name": "octreotide",
+    "category": "Endocrine / Metabolic",
+    "isCursed": false,
+    "color": "#26a69a",
+    "routes": [
+      "IV",
+      "SC"
+    ],
+    "onsetSec": 18,
+    "peakSec": 45,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": -0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "HR",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Somatostatin analog that suppresses multiple secretory systems.",
+      "flavor": "A hormone mute button with a mildly sinister bedside manner."
+    }
+  },
+  {
+    "id": "potassium-chloride",
+    "rxcui": "8591",
+    "name": "potassium chloride",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ef6c00",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 10,
+    "peakSec": 30,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "K",
+        "amount": 2.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "hyperkalemia"
+    ],
+    "bookText": {
+      "mechanism": "Direct potassium supplementation.",
+      "flavor": "Helpful in the right dose, flatline fanfiction in the wrong one."
+    }
+  },
+  {
+    "id": "magnesium-sulfate",
+    "rxcui": "6585",
+    "name": "magnesium sulfate",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#fb8c00",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 10,
+    "peakSec": 28,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Mg",
+        "amount": 2.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "HR",
+        "amount": -0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Magnesium replacement and membrane stabilization.",
+      "flavor": "The go-to apology gift for torsades-prone myocardium."
+    }
+  },
+  {
+    "id": "calcium-gluconate",
+    "rxcui": "1908",
+    "name": "calcium gluconate",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffb300",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 8,
+    "peakSec": 20,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "Ca",
+        "amount": 2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "MAP",
+        "amount": 0.4,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Calcium replacement and membrane stabilization.",
+      "flavor": "The heart stops looking quite so electrified by potassium nonsense."
+    }
+  },
+  {
+    "id": "sodium-bicarbonate",
+    "rxcui": "36676",
+    "name": "sodium bicarbonate",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffa726",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 8,
+    "peakSec": 20,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "pH",
+        "amount": 0.8,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "Na",
+        "amount": 0.8,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      },
+      {
+        "vital": "K",
+        "amount": -0.4,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 45
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "hypernatremia"
+    ],
+    "bookText": {
+      "mechanism": "Alkali load with sodium payload.",
+      "flavor": "pH rises, sodium rises, and acid problems temporarily lose the argument."
+    }
+  },
+  {
+    "id": "normal-saline",
+    "rxcui": "9863",
+    "name": "normal saline",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffe082",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "MAP",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "Na",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "hypernatremia"
+    ],
+    "bookText": {
+      "mechanism": "Isotonic sodium chloride volume expansion.",
+      "flavor": "The default wet answer to many bad situations."
+    }
+  },
+  {
+    "id": "lactated-ringers",
+    "rxcui": "manual:lactated-ringers",
+    "name": "lactated Ringer's",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffecb3",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "MAP",
+        "amount": 0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "Na",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "Ca",
+        "amount": 0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Balanced crystalloid volume expansion.",
+      "flavor": "A slightly classier puddle than saline."
+    }
+  },
+  {
+    "id": "hypertonic-saline-3",
+    "rxcui": "9863",
+    "name": "hypertonic saline 3%",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffd54f",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 8,
+    "peakSec": 18,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "Na",
+        "amount": 2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      },
+      {
+        "vital": "MAP",
+        "amount": 0.5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "hypernatremia"
+    ],
+    "bookText": {
+      "mechanism": "Hypertonic sodium load.",
+      "flavor": "A concentrated answer for sodium disasters and a concentrated way to cause them."
+    }
+  },
+  {
+    "id": "mannitol",
+    "rxcui": "6628",
+    "name": "mannitol",
+    "category": "Electrolytes / Critical-care fluids",
+    "isCursed": false,
+    "color": "#ffcc80",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Na",
+        "amount": 0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "MAP",
+        "amount": -0.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [
+      "hypernatremia"
+    ],
+    "bookText": {
+      "mechanism": "Osmotic agent that redistributes water and drives diuresis.",
+      "flavor": "The fluid shifts look clever until sodium and pressure get weird."
+    }
+  },
+  {
+    "id": "activated-charcoal",
+    "rxcui": "272",
+    "name": "activated charcoal",
+    "category": "Antidotes / Misc",
+    "isCursed": false,
+    "color": "#424242",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 15,
+    "peakSec": 35,
+    "durationSec": 120,
+    "baseEffects": [],
+    "cypTags": [
+      "Adsorption-substrate",
+      "EHC-inhibitor"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Gastrointestinal adsorption that reduces oral absorption.",
+      "flavor": "Messy black slurry with a real talent for making pills regret entering the stomach."
+    }
+  },
+  {
+    "id": "fomepizole",
+    "rxcui": "15226",
+    "name": "fomepizole",
+    "category": "Antidotes / Misc",
+    "isCursed": false,
+    "color": "#616161",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 10,
+    "peakSec": 25,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "pH",
+        "amount": 0.05,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [
+      "Alcohol-dehydrogenase-inhibitor",
+      "CYP2E1-inhibitor"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Alcohol dehydrogenase inhibition.",
+      "flavor": "Stops toxic alcohol stories before they become kidney-and-brain epics."
+    }
+  },
+  {
+    "id": "n-acetylcysteine",
+    "rxcui": "197",
+    "name": "N-acetylcysteine",
+    "category": "Antidotes / Misc",
+    "isCursed": false,
+    "color": "#757575",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 18,
+    "peakSec": 45,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Glutathione-restoring antidote support.",
+      "flavor": "Smells suspicious, behaves helpfully."
+    }
+  },
+  {
+    "id": "methylene-blue",
+    "rxcui": "6878",
+    "name": "methylene blue",
+    "category": "Antidotes / Misc",
+    "isCursed": false,
+    "color": "#1e88e5",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 12,
+    "peakSec": 35,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": 1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      }
+    ],
+    "cypTags": [
+      "CYP1A2-inhibitor",
+      "CYP2B6-inhibitor",
+      "CYP2C19-inhibitor",
+      "CYP2C8-inhibitor",
+      "CYP2C9-inhibitor",
+      "CYP2D6-inhibitor",
+      "CYP3A4-inhibitor"
+    ],
+    "stackTags": [
+      "serotonergic"
+    ],
+    "bookText": {
+      "mechanism": "Redox-active antidote with serotonergic interaction baggage.",
+      "flavor": "The blood gets bluer, the oxygen story improves, and SSRIs file complaints."
+    }
+  },
+  {
+    "id": "milk",
+    "rxcui": null,
+    "name": "Milk",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#fffde7",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 4,
+    "peakSec": 10,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 60
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional fat embolism catastrophe.",
+      "flavor": "A breakfast decision promoted to a code-blue incident."
+    }
+  },
+  {
+    "id": "plain-water",
+    "rxcui": null,
+    "name": "Plain water",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#e3f2fd",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 3,
+    "peakSec": 8,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "K",
+        "amount": 2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "SpO2",
+        "amount": -1.5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional hemolysis and electrolyte chaos.",
+      "flavor": "Crystal clear, immediately ruinous."
+    }
+  },
+  {
+    "id": "dead-sea-water",
+    "rxcui": null,
+    "name": "Dead Sea water",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#64b5f6",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 2,
+    "peakSec": 6,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "Na",
+        "amount": 5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 30
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -5,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional hypernatremia jump-scare.",
+      "flavor": "An oceanic war crime in syringe format."
+    }
+  },
+  {
+    "id": "one-liter-nitroglycerine",
+    "rxcui": null,
+    "name": "1 liter of nitroglycerine",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#ffb300",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 1,
+    "peakSec": 4,
+    "durationSec": 120,
+    "baseEffects": [
+      {
+        "vital": "BP_sys",
+        "amount": -12,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      {
+        "vital": "MAP",
+        "amount": -10,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -6,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 25
+      }
+    ],
+    "cypTags": [
+      "UGT-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional megadose vasodilatory collapse.",
+      "flavor": "Every vessel says yes at once and the pressure leaves the chat."
+    }
+  },
+  {
+    "id": "crude-oil",
+    "rxcui": null,
+    "name": "Crude oil",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#212121",
+    "routes": [
+      "IV",
+      "PO"
+    ],
+    "onsetSec": 5,
+    "peakSec": 14,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "RR",
+        "amount": -2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional hydrocarbon embolic disaster.",
+      "flavor": "Industrial sludge meets pulmonary circulation. Predictable screaming follows."
+    }
+  },
+  {
+    "id": "gasoline",
+    "rxcui": null,
+    "name": "Gasoline",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#ffeb3b",
+    "routes": [
+      "INH",
+      "PO"
+    ],
+    "onsetSec": 5,
+    "peakSec": 14,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "RR",
+        "amount": -1.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional chemical pneumonitis with ignition nonsense.",
+      "flavor": "The airway becomes a bad engine project."
+    }
+  },
+  {
+    "id": "super-glue",
+    "rxcui": null,
+    "name": "Super glue",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#90a4ae",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 2,
+    "peakSec": 6,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -3.2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      },
+      {
+        "vital": "MAP",
+        "amount": -2.2,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 40
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional vascular solidification.",
+      "flavor": "The circulation becomes an arts-and-crafts project."
+    }
+  },
+  {
+    "id": "elmers-glue",
+    "rxcui": null,
+    "name": "Elmer's glue",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#f5f5f5",
+    "routes": [
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 8,
+    "peakSec": 18,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional obstruction or mild embolic silliness depending on route.",
+      "flavor": "Classroom supply, terrible translational medicine."
+    }
+  },
+  {
+    "id": "red-wine",
+    "rxcui": null,
+    "name": "Red wine",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#8e244d",
+    "routes": [
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 10,
+    "peakSec": 25,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "RR",
+        "amount": -0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      },
+      {
+        "vital": "HR",
+        "amount": 0.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 140
+      }
+    ],
+    "cypTags": [
+      "Alcohol-dehydrogenase-substrate",
+      "CYP2E1-inducer",
+      "CYP2E1-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional ethanol curve with extra dramatic route stupidity.",
+      "flavor": "Dinner pairing for catastrophic judgment."
+    }
+  },
+  {
+    "id": "liquid-mercury",
+    "rxcui": null,
+    "name": "Liquid metal (mercury)",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#b0bec5",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 6,
+    "peakSec": 18,
+    "durationSec": 240,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "K",
+        "amount": 0.6,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional nephro-neuro metal collapse.",
+      "flavor": "The dummy starts sweating chrome and making bad life choices."
+    }
+  },
+  {
+    "id": "liquid-nitrogen",
+    "rxcui": null,
+    "name": "Liquid nitrogen",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#b3e5fc",
+    "routes": [
+      "TOPICAL"
+    ],
+    "onsetSec": 1,
+    "peakSec": 3,
+    "durationSec": 90,
+    "baseEffects": [
+      {
+        "vital": "Temp",
+        "amount": -8,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 25
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional cryogenic tissue failure.",
+      "flavor": "Frostbite with theatrical confidence."
+    }
+  },
+  {
+    "id": "bleach",
+    "rxcui": null,
+    "name": "Bleach",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#fafafa",
+    "routes": [
+      "PO",
+      "IV"
+    ],
+    "onsetSec": 4,
+    "peakSec": 12,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "pH",
+        "amount": -0.7,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -1.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional caustic and hemolytic damage.",
+      "flavor": "A household cleaner with terminal bedside manners."
+    }
+  },
+  {
+    "id": "battery-acid",
+    "rxcui": null,
+    "name": "Battery acid",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#ffcc80",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 4,
+    "peakSec": 10,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "pH",
+        "amount": -1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -1.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional corrosive GI burn and acidosis.",
+      "flavor": "The stomach would like to file a criminal complaint."
+    }
+  },
+  {
+    "id": "holy-water",
+    "rxcui": null,
+    "name": "Holy water",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#bbdefb",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 2,
+    "peakSec": 4,
+    "durationSec": 40,
+    "baseEffects": [],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "No effect. Possibly emotional support.",
+      "flavor": "The monitor remains unconvinced."
+    }
+  },
+  {
+    "id": "mercury-thermometer",
+    "rxcui": null,
+    "name": "Liquid mercury thermometer (whole)",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#cfd8dc",
+    "routes": [
+      "PO"
+    ],
+    "onsetSec": 6,
+    "peakSec": 16,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional laceration plus mercury leak.",
+      "flavor": "A diagnostic tool upgraded into slapstick trauma."
+    }
+  },
+  {
+    "id": "espresso-one-liter",
+    "rxcui": null,
+    "name": "Espresso (1 L)",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#4e342e",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 2,
+    "peakSec": 8,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "HR",
+        "amount": 6,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 60
+      },
+      {
+        "vital": "Consciousness",
+        "amount": 3,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 60
+      },
+      {
+        "vital": "Temp",
+        "amount": 0.8,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 60
+      }
+    ],
+    "cypTags": [
+      "CYP1A2-substrate"
+    ],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional giga-caffeine bolus.",
+      "flavor": "Barista malpractice as a cardiovascular event."
+    }
+  },
+  {
+    "id": "glitter",
+    "rxcui": null,
+    "name": "Glitter",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#f06292",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 4,
+    "peakSec": 12,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -3,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional sparkly microemboli.",
+      "flavor": "Craft herpes reaches the pulmonary circulation."
+    }
+  },
+  {
+    "id": "sand",
+    "rxcui": null,
+    "name": "Sand",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#d7b77a",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 6,
+    "peakSec": 16,
+    "durationSec": 220,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -2.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      },
+      {
+        "vital": "MAP",
+        "amount": -0.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 120
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional particulate emboli.",
+      "flavor": "The body does not appreciate being turned into a terrarium."
+    }
+  },
+  {
+    "id": "honey",
+    "rxcui": null,
+    "name": "Honey",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#fbc02d",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 8,
+    "peakSec": 16,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Glucose",
+        "amount": 1.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      },
+      {
+        "vital": "MAP",
+        "amount": -0.5,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 80
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional thick-tubing embolic sugar comedy.",
+      "flavor": "A beekeeper's idea of vascular engineering."
+    }
+  },
+  {
+    "id": "pure-oxygen-iv-bolus",
+    "rxcui": null,
+    "name": "Pure oxygen (100%, 1L IV bolus)",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#e1f5fe",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 1,
+    "peakSec": 2,
+    "durationSec": 60,
+    "baseEffects": [
+      {
+        "vital": "SpO2",
+        "amount": -10,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 10
+      },
+      {
+        "vital": "MAP",
+        "amount": -10,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 10
+      },
+      {
+        "vital": "Consciousness",
+        "amount": -10,
+        "curve": "instant",
+        "startSec": 0,
+        "durationSec": 10
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional air embolism insta-disaster.",
+      "flavor": "The line fills with doom and the monitor stops negotiating."
+    }
+  },
+  {
+    "id": "ferrofluid",
+    "rxcui": null,
+    "name": "Ferrofluid",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#263238",
+    "routes": [
+      "IV"
+    ],
+    "onsetSec": 5,
+    "peakSec": 12,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "MAP",
+        "amount": -1,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      },
+      {
+        "vital": "SpO2",
+        "amount": -1.4,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 90
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional magnetically theatrical embolic sludge.",
+      "flavor": "Especially dramatic once electricity and magnets enter the plot."
+    }
+  },
+  {
+    "id": "wd-40",
+    "rxcui": null,
+    "name": "WD-40",
+    "category": "Antidotes / Misc",
+    "isCursed": true,
+    "color": "#f9a825",
+    "routes": [
+      "IV",
+      "TOPICAL"
+    ],
+    "onsetSec": 6,
+    "peakSec": 16,
+    "durationSec": 180,
+    "baseEffects": [
+      {
+        "vital": "Consciousness",
+        "amount": -1.2,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      },
+      {
+        "vital": "SpO2",
+        "amount": -1.8,
+        "curve": "linear-onset",
+        "startSec": 0,
+        "durationSec": 100
+      }
+    ],
+    "cypTags": [],
+    "stackTags": [],
+    "bookText": {
+      "mechanism": "Game-fictional oily toxicity.",
+      "flavor": "Technically multi-purpose. None of the purposes are vascular."
+    }
+  }
+]

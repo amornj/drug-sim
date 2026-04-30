@@ -6,6 +6,7 @@
     "build:data": "node scripts/generate-ddinter.mjs",
     "build:cyp-pairs": "node scripts/generate-cyp-pairs.mjs",
     "build:all": "npm run build:data && npm run build:cyp-pairs && npm run build:data",
+    "export:unity": "node --experimental-strip-types scripts/export-unity.ts",
     "stage:openfda-labels": "node scripts/pull-openfda-labels.mjs",
     "dev": "next dev",
     "build": "next build",

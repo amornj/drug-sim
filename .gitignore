@@ -19,6 +19,15 @@
 
 # production
 /build
+/unity/Library/
+/unity/Temp/
+/unity/Logs/
+/unity/UserSettings/
+/unity/Build/
+*.csproj
+*.sln
+*.user
+*.unitypackage
 
 # misc
 .DS_Store
